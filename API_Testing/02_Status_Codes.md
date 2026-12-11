@@ -1,3 +1,68 @@
+
+## Important status codes:
+
+## P1 – Must know thoroughly
+
+| Status code | Meaning                |
+| ----------- | ---------------------- |
+| 200         | OK                     |
+| 201         | Created                |
+| 202         | Accepted               |
+| 204         | No Content             |
+| 301         | Moved Permanently      |
+| 302         | Found                  |
+| 304         | Not Modified           |
+| 400         | Bad Request            |
+| 401         | Unauthorized           |
+| 403         | Forbidden              |
+| 404         | Not Found              |
+| 405         | Method Not Allowed     |
+| 409         | Conflict               |
+| 415         | Unsupported Media Type |
+| 422         | Unprocessable Content  |
+| 429         | Too Many Requests      |
+| 500         | Internal Server Error  |
+| 502         | Bad Gateway            |
+| 503         | Service Unavailable    |
+| 504         | Gateway Timeout        |
+
+## P2 – Should know
+
+| Status code | Meaning                         |
+| ----------- | ------------------------------- |
+| 100         | Continue                        |
+| 101         | Switching Protocols             |
+| 206         | Partial Content                 |
+| 307         | Temporary Redirect              |
+| 308         | Permanent Redirect              |
+| 410         | Gone                            |
+| 412         | Precondition Failed             |
+| 413         | Content Too Large               |
+| 416         | Range Not Satisfiable           |
+| 417         | Expectation Failed              |
+| 426         | Upgrade Required                |
+| 428         | Precondition Required           |
+| 431         | Request Header Fields Too Large |
+| 451         | Unavailable For Legal Reasons   |
+| 501         | Not Implemented                 |
+| 505         | HTTP Version Not Supported      |
+
+## P3 – Awareness is sufficient
+
+| Category      | Status codes                                     |
+| ------------- | ------------------------------------------------ |
+| Informational | 102, 103                                         |
+| Success       | 203, 205, 207, 208, 226                          |
+| Redirection   | 300, 303, 305, 306                               |
+| Client errors | 402, 407, 408, 411, 414, 418, 421, 423, 424, 425 |
+| Server errors | 506, 507, 508, 510, 511                          |
+
+**My recommendation:** Master P1 first. Be able to explain the meaning, real-time scenario, expected API behaviour and Rest Assured validation for each code.
+
+
+
+====================================================================
+
 # **HTTP Status Codes – Complete SDET Interview Reference**
 
 HTTP status codes are divided into **5 categories**.
