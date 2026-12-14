@@ -1,9 +1,3 @@
-I will take the role of a **Senior QA Automation Interviewer hiring a candidate with 4+ years of experience in Manual Testing and Selenium Automation Testing.**
-
-My expectation is not that the candidate simply knows Selenium methods. I expect someone who can independently understand requirements, prepare test plans, identify scenarios, perform manual testing, automate test cases using Selenium Java, maintain an automation framework, investigate failures, and communicate defects effectively.
-
-The questions below are structured like an actual 4+ years experience interview.
-
 ## **Selenium & Manual UI Testing – Interview Preparation**
 
 Experience level
